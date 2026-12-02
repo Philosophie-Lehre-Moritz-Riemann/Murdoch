@@ -289,3 +289,73 @@ Textgrundlage: Die Idee der Vollkommmenheit, S. 50-61
 Die Aufmerksamkeit ist eine Anstrengung, vielleicht die größte von allen, aber sie ist eine negative Anstrengung. Sie selbst ermüdet nicht. … Die Aufmerksamkeit besteht darin, das Denken auszusetzen, den Geist verfügbar, leer und für den Gegenstand offen zu halten, die verschiedenen erworbenen Kenntnisse, die man zu benutzen genötigt ist, in sich dem Geist zwar nahe und erreichbar, doch auf einer tieferen Stufe zu erhalten, ohne dass sie ihn berührten. … Und vor allem soll der Geist leer sein, wartend, nichts suchend, aber bereit, den Gegenstand, der in ihn eingehen wird, in seiner nackten Wahrheit aufzunehmen. 
 
 (Zeugnis für das Gute,Traktate, Briefe, Aufzeichnungen. Olten 1979, S. 61)
+
+
+## Sitzung am 25.11.2026
+
+Textgrundlage: Iris Murdoch, Über "Gott" und "Gut", S. 62-75
+
+### Protokoll von René Fidel
+
+**1. Präsentation des Protokolls zur vorherigen Sitzung**
+
+Zum Beginn der Sitzung werden die Ergebnisse aus dem Protokoll zur Sitzung am 18.11.2026 präsentiert. Zentrale Themen der letzten Sitzung waren der Aufmerksamkeitsbegriff,  das Gehorsam auf die Wirklichkeit, der Mensch als imperfektes Wesen, welches seine animalische Natur überwinden muss; das Streben nach Vollkommenheit und das moralische Ideal.
+
+
+**2. Einführung des zweiten Textes *Über »Gott« und »Gut«* und erste Eindrücke**
+
+Nach der Präsentation führt die Seminarleitung den zweiten Text aus Iris Murdochs *Souveränität des Guten*, *Über »Gott« und »Gut«*, als Thematik der Sitzung ein. Im Anschluss darauf wird über den geschichtlichen Kontext vom Titel des Textes gesprochen. Die Idee eines Gottes und, ob diese in der Gesellschaft gebraucht wird, sind dabei zentrale Themenpunkte. Hierauf wird das Plenum nach Eindrücken zur ersten Seite des Textes befragt. Es werden dann verschiedene Themenpunkte und Forderungen von Iris Murdoch aus dem Text genannt. Zum einen verlangt Iris Murdoch eine Reform der Philosophie, sodass sie Liebe als wichtigen Begriff beinhaltet und zum Leben eines Individuums anwendbar ist; zum anderen kritisiert sie die zur Zeit der Veröffentlichung aktuelle Verbreitung des Existenzialismus.
+
+
+**3. Fragestellung über Existenzialismus-Kritik**
+
+Folgend wird angeknüpft zum letzten Punkt eine weitere Frage darüber gestellt, was Iris Murdoch an den Existenzialismus spezifisch kritisiert. Dabei wurde erschlossen, dass Murdoch den Existenzialismus als zu optimistisch sieht. Im Bezug auf diese Antwort wird in Frage gestellt woher Murdoch zum Beschluss kommt, dass der Existenzialismus optimistisch ist, wenn Existenzialisten sich eher pessimistisch zur Einsamkeit und Handlungsfreiheit des Individuums äußern. Als Antwort wurde gesagt, dass der Existenzialismus optimistisch ist in dem Sinne, dass der Mensch nach ihm seine Moral selber setzen kann als allein gestelltes Individuum.
+
+
+***4. Fragestellung über Humanismus-Kritik**
+
+Auf der ersten Seite des Textes nennt Iris Murdoch zum Vergleichen mit dem Existenzialismus auch den Humanismus: „Gleiches gilt auch und noch offensichtlicher für so fadenscheinige Credos wie beispielsweise den »Humanismus«, mit denen man heutzutage versucht sein mag, die philosophische Leere zu füllen.“ Im Bezug auf diesen Satz wird das Plenum gefragt, was Murdoch an dem Humanismus zu kritisieren hat. Als Antwort wurde erschlossen, dass der Humanismus auch optimistisch ist, da er den Menschen als Zentrum und Wertmaßstab für Moral sieht. Der Humanismus ist „fadenscheinig“, weil er sich auf keinen Ursprung, auf keine Archē, *zurückbinden kann für seine Werte. Im Zusammenhang zu diesem Punkt ist der Beschluss gekommen, dass der Mensch nicht selbst-ursächlich sein kann.
+
+
+**5. Diskurs über die Behauptung „Eine Moralphilosophie sollte bewohnt sein.“**
+
+Nach einer Auseinandersetzung im Plenum mit den von Murdoch erwähnten Philosophen, darunter Kierkegaard; Heidegger und Sartre, wird die Bedeutung von Murdochs Aussage „Eine Moralphilosophie sollte bewohnt sein.“ erfragt. Dabei wird festgestellt, dass Murdoch eine anwendbare Philosophie fordert, welche nicht in extremst abstrakte Konzepte abgeleitet wird.
+
+
+**6. Rolle vom Empirismus**
+
+Nachfolgend diskutiert das Plenum über die Rolle des Empirismus und was Murdoch gegen ihn argumentiert. Es wird erfasst, dass nach Murdoch der Empirismus krankhaft versucht die Philosophie mit der Wissenschaft zu verknüpfen und in der Suche nach absoluter Wahrheit sich zu sehr damit befasst moralische Urteile zu beschreiben als zu fallen.
+
+
+**7. Auffassung Freuds und das Gute**
+
+Fortlaufend wird ein Diskurs angefangen über das Menschenbild von Freud, welches Murdoch im Text äußert. Dieses Bild ist im Vergleich zum Existenzialismus pessimistisch und sieht den Menschen als sündiges und für Ethik ungeeignetes Wesen, welches ein Sklave seiner Triebe und Geschichte ist. Diese Auffassung ist nach Murdoch unbefriedigend für Moralphilosophie, da sie den Menschen als Triebwesen reduziert und determiniert seinen Trieben zu gehorchen. Im Anschluss an dieser Skizze, welche die Eigenschaft gut zu sein als Voraussetzung und auch als Ziel dem Menschen abstreitet, stellt Murdoch im Text die Frage was einen guten Mensch eigentlich ausmacht und, ob dieser sich moralisch verbessern kann. Hierbei wird erfasst, dass Güte als Eigenschaft schwer zu beschreiben ist und im empirischen Sinne wenig Evidenz aufweist. Angeknüpft wird hieran, dass der Wert der Güte weniger Bedeutung hat, da durch die Abwendung Gottes ihre Position in der religiösen Wertehierarchie verloren ging. Deswegen muss was damals als religiöse Praxis galt neu interpretiert werden, damit Güte ausgeübt wird.
+
+
+***8. Gott: Begriff, Konzept und Bedeutung**
+
+Daraufhin wird im Plenum Murdochs Definition von Gott in die Diskussion eingebracht: „\[…\] ein einzelner, vollkommener, transzendenter, nichtabbildbarer und notwendigerweise wirklicher Gegenstand zugewandter Aufmerksamkeit*.“ Hierbei ist der direkte Begriff „Gott“ nicht von Wichtigkeit, sondern das Konzept, was er beinhaltet. Erschlossen wird im Plenum, dass, trotz der Unterscheidung der Konzepte vom Guten und Gott, die beiden miteinander verknüpft sind. Dabei soll Gott als Beispiel für das schwer erfassbare Gute dienen. Im Anschluss dieser Erkenntnis wird dann hinterfragt von Murdoch was das Ergebnis davon ist, diese Vorstellung von Gott aufzugeben. Hieran findet sich die Idee des Existenzialismus wieder, da der Mensch einen anderen Wertmaßstab als Gott finden muss und als Antwort sich selbst auswählt. Erschlossen wurde, dass Murdoch dadurch vorschlägt, dass ohne dem Konzept Gottes, Werte ihre Selbstverständlichkeit verlieren. Gott übernimmt folglich eine notwendige transzendente Rolle als Ursprung, Konzept und Maßstab für den Menschen. Basierend auf diesen Entschluss wird aus dem Plenum gefragt, ob nach dieser Idee dann die Philosophie bewohnbar ist wie es Murdoch fordert, wenn Atheisten ausgeschlossen werden.
+
+
+**9. Abschlusspunkt Tugend**
+
+Als letzte Fragestellung der Sitzung soll erfasst werden wie Iris Murdoch den Tugendbegriff definiert und verwendet. Der Begriff ist ähnlich wie Güte schwer zu definieren und wird durch sich selbst beschrieben, folglich eine Tugend wird durch andere Tugenden beschrieben. Im Gegensatz zum Guten bezieht sich die mehr  Tugend auf praktisch anwendbares Handeln. Hierbei scheint die Verständnis Tugend den Vorrang zu der des Guten zu haben, da die Tugend einem hilft dieses im Leben zu verstehen. Zuletzt wurde angeknüpft, dass in der nächsten Sitzung auf den Begriff der Transzendenz eingegangen wird, und, dass zur Vorbereitung der zweite Text Über »Gott« und »Gut« *zu Ende gelesen werden soll.
+
+
+**Literaturverzeichnis**
+
+Iris Murdoch (1971), *Die Souveränität des Guten*, übers. v. Eva-Maria Düringer, Frankfurt a.M.: Suhrkamp 2023
+
+## Sitzung am 2.12.2026
+
+Textgrundlage: Iris Murdoch, Über "Gott" und "Gut", S. 75-92.
+
+### Ontologischer Gottesbeweis
+
+In der Struktur von Anselm von Canterbury und René Descartes
+
+1. Annahme des Gegenteils: Das, worüber hinaus nichts Größeres gedacht werden kann [d.  i. Gott], existiert nicht in Wirklichkeit, sondern nur im Verstand.
+2. Wenn (1), dann kann etwas gedacht werden, das größer ist als das, worüber hinaus nichts Größeres gedacht werden kann (nämlich ebendieses, jedoch mit der zusätzlichen Qualität, dass es auch in Wirklichkeit existiert, was dann größer ist als das lediglich Gedachte, welches nicht in der Wirklichkeit existiert).
+3. Wenn etwas gedacht werden kann, das größer ist als das, worüber hinaus nichts Größeres gedacht werden kann, dann ist das, worüber hinaus nichts Größeres gedacht werden kann, etwas, worüber hinaus Größeres gedacht werden kann.
+4. Das, worüber hinaus nichts Größeres gedacht werden kann, ist etwas, worüber hinaus Größeres gedacht werden kann [aus (1), (2) und (3) durch zweimalige Anwendung des Modus ponens].
+5. (4) ist widersprüchlich und daher (1) falsch, d. h.: Das, worüber hinaus nichts Größeres gedacht werden kann [d.  i. Gott], existiert in Wirklichkeit und nicht nur im Verstand [aus (1)–(4) durch reductio ad absurdum].
