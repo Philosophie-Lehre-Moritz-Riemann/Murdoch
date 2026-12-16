@@ -359,3 +359,166 @@ In der Struktur von Anselm von Canterbury und René Descartes
 3. Wenn etwas gedacht werden kann, das größer ist als das, worüber hinaus nichts Größeres gedacht werden kann, dann ist das, worüber hinaus nichts Größeres gedacht werden kann, etwas, worüber hinaus Größeres gedacht werden kann.
 4. Das, worüber hinaus nichts Größeres gedacht werden kann, ist etwas, worüber hinaus Größeres gedacht werden kann [aus (1), (2) und (3) durch zweimalige Anwendung des Modus ponens].
 5. (4) ist widersprüchlich und daher (1) falsch, d. h.: Das, worüber hinaus nichts Größeres gedacht werden kann [d.  i. Gott], existiert in Wirklichkeit und nicht nur im Verstand [aus (1)–(4) durch reductio ad absurdum].
+
+## Sitzung am 9.12.2026
+
+Textgrundlage: Iris Murdoch, Über "Gott" und "Gut", S. 75-92
+
+### Protokoll von Jori Maschler
+
+Thema: Abschluss des Essays „Über ‚Gott' und ‚Gut'"
+
+**Die Via Negativa als moralphilosophische Methode**
+
+Das Seminar wurde begonnen, in dem wir auf folgendes Problem der letzten Sitzung eingingen: „Inwieweit muss ich Subjektivität aufgeben, um einen moralischen Realismus zu erreichen?"[^1]
+
+Wichtig in der Diskussion um das Thema ist der Begriff der Via Negativa. Er bedeutet, dass wir das Gute erreichen, indem wir dafür sorgen, dass wir nicht Schlechtes tun.
+
+Moralischer Fortschritt wird erreicht, in einem Kampf gegen den Egoismus. Dieser Gedanke entspricht dem Menschenbild des Existenzialismus, und ist pessimistischer Natur. Er geht von der Grundannahme aus, dass Menschen verdorben sind.
+
+Unter diesen Voraussetzungen stellt sich also die Frage, wie Menschen trotz dessen in der Lage sind, Gutes zu tun. Besteht die moralische Arbeit darin, den „Luzifer auf der Schulter" mit einzubinden, und ihn gleichzeitig zu bändigen?
+
+Iris Murdoch betrachtet das als unbefriedigend. Sie ist der Ansicht, dass Menschen eine Art Vorbild benötigen.
+
+**Die Kontemplation nach dem Guten**
+
+Der Begriff der Kontemplation bezeichnet eine ruhige, in sich gekehrte Betrachtung. Im religiösen Kontext bedeutet er, sich in Gottes Werk zu versenken.
+
+Iris Murdoch ist der Ansicht, dass wir ein Gut als Vorbild brauchen, dem wir nachstreben können. So sieht sie auch einen Nutzen im Gebet. [^2] Jedoch plädiert sie nicht für den Glauben an einen Gott, sondern möchte stattdessen das Gute als metaphysische Instanz einführen, auf die wir unseren Fokus richten sollen.[^3]
+
+Die Vorstellung des Guten verlässt jedoch die Empirie, vielleicht sogar die Ebene des Realen. Jedoch können wir im schönen das gute schauen. Denn etwas kann nur schön sein, wenn es gut ist.[^4]
+
+**Das Problem des Guten und der Tugend**
+
+In dem Gespräch stellte sich nun die Frage, wie wir das gute in unser Leben bringen könnten. Sowie zu der Antwort, dass wir die Tugenden in unser Leben einbinden müssten.
+
+Iris Murdoch schreibt dazu: „Der einzige wahre Weg, gut zu sein, besteht darin, gut für nichts zu sein […]"[^5]
+
+Es geht darum, kein Ziel zu verfolgen, und das Gute aus seinem Zweck herauszulösen.
+
+So erklärt es Aristoteles schon in seiner nikomachischen Ethik. In der es vier Arten von Zielen (telos) gibt. Das „telos teleiotaton" stellte bei ihm das oberste aller Ziele dar. Dieses Ziel ruht in sich selbst, und ist nur durch regelmäßiges Praktizieren erreichbar. Es stellt die Eudaimonia dar.
+
+**Moralphilosophische Ansätze, zum guten Handeln.**
+
+Wir stellten fest, dass es unbefriedigend ist, die Tugend, und das Gute nur mit sich selbst definieren zu können.
+
+Für eine andere moralphilosophische Herangehensweise betrachteten wir so den französischen Sozialphilosophen Marcel Mauss.
+
+Er unterscheidet zwischen „quid pro quo", dem Tauschhandel, und zwischen „do ut des", was so viel heißt wie: „Gib, damit dir gegeben wird". „Do ut des" bedeutet, dass wir gut handeln, da wir uns wünschen, dass alle es tun würden.
+
+Es geht über die Goldene Regel hinaus. Die Goldene Regel, als moralphilosophisches Prinzip hat nämlich das Problem, dass sie höchst subjektiv ist.
+
+**Das Dilemma zwischen Subjektivität und Objektivität**
+
+Um uns auf den Anfang der Sitzung zurückzubeziehen, kamen wir zu der Frage, inwieweit wir unsere Subjektivität aufgeben müssen, zugunsten einer Objektivität.
+
+Iris Murdoch geht es um einen moralischen Realismus, nicht um einen moralischen Rationalismus. Darum, dass die Philosophie im echten Leben verankert wird.[^6]
+
+Das bedeutet für sie eine Vermittlungsaufgabe. Zwischen dem selbst, mit seinem Ego, und zwischen dem Ideal des Guten.
+
+Dabei haben wir jedoch folgendes Dilemma festgestellt: Einem Ideal zu folgen, bedeutet „je mehr, desto besser", das widerspricht jedoch der Vermittlungsaufgabe.
+
+Daraufhin gingen wir auf Iris Murdochs Bild der zwischenmenschlichen Liebe ein.[^7]
+
+Sie misst ihr zwar einen Wert zu, behauptet jedoch, sie sei zu schnell besitzergreifend und eigennützig. Das höchste Ziel liegt darin, etwas zu lieben, ohne es besitzen zu wollen, etwas, das Iris Murdoch nur in der Kunst findet.
+
+In der Diskussion kam die Frage auf, ob Kunst nicht ebenfalls aus egoistischen Gründen betrieben werden konnte, wie z. B. aufgrund von Geldgier. Wo wäre dann der von Iris Murdoch hervorgehobene Unterschied zwischen der Liebe zur Kunst, und der romantischen Liebe?
+
+Wir kamen zu dem Ergebnis, dass Iris Murdoch ein interessantes Bild von Kunst hat, als Realitätssuche, während sie dazu neigt, die romantische Liebe auf ein Klischee zu reduzieren.
+
+Wenn Iris Murdoch ernst genommen wird, entsteht ein Entsubjektivierungsproblem. Ein Dilemma, das daherkommt, dass versucht wird, ein gesellschaftliches Problem ohne Bezug zum Individuum zu erklären.
+
+**Heidegger, als Luzifer in Person**
+
+Die abschließende Frage der Stunde lautete: „Warum bezeichnet Iris Murdoch Heidegger, als Luzifer in Person beschrieb?"[^8]
+
+Luzifers Namensbedeutung, ist „Der Lichtbringer". Seine Figur spielt dieselbe Rolle wie Prometheus (der Feuerbringer), der den Menschen entgegen dem Willen der Götter das Feuer gebracht hat.
+
+Heidegger wird also als Luzifer bezeichnet, weil er etwas, das im Verborgenen bleiben sollte, an das Licht gebracht hat.
+
+Auch Kant wird dieser Name zugeschrieben, da sein Rationalismus Licht in die Dunkelheit der Unmündigkeit des Volkes gebracht hat.
+
+Literaturverzeichnis:  
+Iris Murdoch: „Die Souveränität des Guten" [1971] Berlin 2023.
+
+[^1]: Iris Murdoch, Die Souveränität des Guten. [1971] Berlin 2023., S. 84-85.
+
+[^2]: Vgl. ebd., S. 70-71.
+
+[^3]: Vgl. ebd., S. 85.
+
+[^4]: Vgl. ebd., S. 76.
+
+[^5]: Vgl. ebd., S. 87.
+
+[^6]: Vgl. ebd., S. 87.
+
+[^7]: Vgl. ebd., S. 91.
+
+[^8]: Vgl. ebd., S. 87.
+
+### Protkoll von Samanta Kulke
+
+ **Einstieg durch Wiederholung** 
+
+Die heutige Seminarsitzung, am 09.12.2026 zum Primärtext “Die Souveränität des Guten” von Iris Murdoch, bildet die Abschlussdiskussion zum Essay, “Über “Gott” “Gut””, auf den Seiten 62-92, im vorliegenden Textband. Dieses Essay war bereits in den letzten beiden Seminarsitzungen der primäre Textgegenstand. Das heutige Seminar Gespräch beginnt mit der Rekapitulation der Sitzung vom 02.12.2026, in welcher die Themen Kunst als moralischer und realer Ausdruck und der Zusammenhang zwischen Schönem und Gutem thematisiert wurden. Außerdem ging es um die Transzendenz und undefinierbarkeit des Guten sowie die Auseinandersetzung mit dem moralischen Realismus und der Analogie zwischen Gott und Gut. 
+
+ **Übergang zur heutigen Sitzung durch Frage aus letztem Protokoll** 
+
+Die heutige Diskussion wurde von der Seminarleitung durch das Aufgreifen der Abschlussfrage aus der Präsentation des Protokolls der letzten Woche eingeleitet. Eine Kommilitonin stellte sich abschließend zur Sitzung am 02.12.2026 in ihrem Protokoll die Frage, ob Murdochs Ideal zum moralischen Realismus, in dem sie das Aufgeben der menschlichen, egoistischen Natur und damit ein Teil der Individualität fordert, überhaupt erstrebenswert sein kann, wenn es uns dem Ideal näher kommend Teile der Menschlichkeit und Persönlichkeit kostet? 
+
+ **Das schlechte Selbst zurückhalten als moralisch gute Handlungen?** 
+
+Daraufhin werden Murdochs Aussagen zur Idee eines schlechten und guten Selbst von der Seminarleitung als Diskussionsgegenstand mit der Frage, was Murdoch mit der Erwähnung des schlechten Selbst argumentativ erreichen will und inwiefern das Betrachten dieser Textstelle relevant für die vorausgegangene Frage ist, herangezogen (S.84-85). Des Weiteren erklärt die Seminarleitung das Konzept der Via negativa, das Murdoch hier verwendet (S.85). Es wird angenommen, dass jeder Mensch eine gute (moralische) und 
+
+schlechte (egoistische) Seite in sich trägt. Beide Seiten sind Bestandteile der menschlichen Natur und allein das Weglassen des Schlechten selbst gilt als moralisch bessere oder sogar gute Handlung. 
+
+Für Murdoch reicht dies nicht aus, um eine moralisch Gute Handlung zu definieren. Sie zieht als Lösungsansatz das richten der liebenden Aufmerksamkeit auf das Gute als Kern für Moralisches heran und beschreibt diese Idee als Analogie zum Gebet (S.85). 
+
+**Die Undefinierbarkeit des Guten** Das Gute ist, im Gegensatz zum Schönen, weder direkt sichtbar noch vollständig erfahrbar. (S.86) Murdochs Argument ist demnach schwer lückenlos zu begründen, ist in gewisser Weise unzureichend und verlässt Teile der Empiri, wie sie selbst sagt (S.90). Um dieses Problem noch einmal zu verdeutlichen, stellt die Seminarleitung die Frage ins Plenum, inwiefern Gutes in Murdochs Augen überhaupt erfahrbar ist? 
+
+In einer Wortmeldung erklärt ein Kommilitone, dass für Murdoch Handlungen nur Gut sind, wenn sie für nichts, bzw. um der Gutheit Willen allein Gut sind (S.87). 
+
+Damit begründet sich das Gute jedoch mit sich selbst und es braucht bereits den Begriff des Guten, um Gutes rechtfertigen zu können. 
+
+Dieses Konzept scheint plausibel, ist für Moralbegründung jedoch unzureichend und bringt die Undefinierbarkeit und die Transzendenz des Guten, die Murdoch immer wieder erwähnt, auf den Punkt (S.85-86). 
+
+ **Exkurs zu weiteren Theorien zu Beweggründen menschlichen Handelns ?** Zum Veranschaulichen dieser Theorie führt die Seminarleitung zwei weitere Theorien zum Thema Telos/Ziele des menschlichen Handelns an. Zunächst die des gesteigerten Telos von Aristoteles. In dieser Theorie gilt erstens das Telos (Ziel) selbst, bei dem Menschen bei einer Handlung ein ganz klares Ziel vor Augen haben. als zweites das Teleion (vollkommenes Ziel), bei dem Menschen bei einer Handlung ein höheres als nur das offensichtliche Ziel vor Augen haben, wie bspw. Charakterbildung, und als letztes das Teleiotaton (vollkommenstes höchstes Endziel), bei dem die menschliche Handlung um ihren eigenen Willen umgesetzt wird. Eine gute Handlung müsste nach Murdoch dann also ein Teleiotaton sein. Auch wird die Idee des “Quid pro quo” (dies für das) und “Do ut des” (ich gebe, damit du gibst) im Zusammenhang mit Marcel Mauss kurz genannt und als weitere Theorie der Gründe menschlichen Handelns angeführt. 
+
+**Entmenschlichung durch das Umsetzen von Murdochs Idealen ?** An dieser Stelle geht das Seminar Gespräch noch einmal zurück zur Einstiegsfrage. Die Kommilitonin, deren Frage die Seminarleitung zum Diskussions Einstieg nutze, bringt ihre Frage, zum Thema aufgeben der Subjektivität für einen Moralischen Realismus und damit moralischen Fortschritt, erneut in die Diskussion ein und Fragt, wie erstrebenswert moralischer Fortschritt nach dieser Theorie überhaupt sein kann. 
+
+Die Seminarleitung betont daraufhin, dass der moralische Realismus für Murdoch ein Ideal darstellt und kein vollständig erreichbaren Zustand. 
+
+Die Kommilitonin erklärt ,dass das Näherkommen eines Ideals Verbesserung bedeuten sollte und dass ein potentielles Erreichen dieses Ideals, auch wenn nur theoretisch möglich, trotzdem erstrebenswert sein muss, um ein Ideal zu sein. In diesem Beispiel also das Aufgeben des egoistischen Selbst für moralischen Fortschritt, nachdem nur noch das Gute Selbst übrig wäre und damit ein Teil der menschlichen Natur und Individualität verloren gehen würde. Das Erreichen dieses Ideals wäre demnach nicht erstrebenswert und daher womöglich gar nicht als Ideal zu definieren. 
+
+Die Seminarleitung führt an der Stelle den Begriff der Liebe an, der sich in diesem Diskurs ähnlich verhält wie das angesprochene Problem des besser werdens von etwas objektivem, Unpersönlichen im Vergleich zum Subjektiven, Menschlichen (S.91). Das Konzept der Liebe taucht bei Murdoch immer wieder auf, an dieser Stelle beschreibt Murdoch die Liebe als Paradox, da die alltägliche subjektive Liebe, die vor allem im Zwischenmenschlichen stattfindet, nicht zu einer moralischen Verbesserung durch bspw. realistisches sehen von einem moralischen Gegenstand, führt. Die objektive, unpersönliche Liebe ist die höchste Form der Liebe und im Gegensatz zur subjektiven Liebe für moralisches Fortschreiten nötig und vor allem in Kunst, nicht im Zwischenmenschlichen, sichtbar. 
+
+Auch diese Idee Murdochs fordert also für moralischen Fortschritt eine gewisse Form von Entmenschlichung, besonders wenn man Murdoch sehr wörtlich nimmt und ist daher definitiv anzweifelbar und diskutierbar. 
+
+ **Die Relevanz des Blickes auf Leid und Reales** 
+
+Eine Kommilitonin stellt eine weitere Frage, zu Murdochs Idee des Sehens, der Realität und des Leides und warum dies so wichtig ist (S.89)? 
+
+Es antwortet zunächst die Seminarleitung, die anbringt, dass Murdoch sich viel auf Simone Weil bezieht, für die ein aufmerksam gerichteter Blick auf das Leid relevant ist, um einen realen Blick zu erlangen und damit moralisch Fortschrittlich zu sein. 
+
+Ein Kommilitone erwähnt, dass Murdoch jedoch nicht behauptet, dass der Anblick von Leid allein moralischer Fortschritt ist (S.84). Woraufhin die Seminarleitung zusammenfasst, dass es für Murdoch zentral darum geht, einen realen Blick zu entwickeln, um moralischen Fortschritt zu machen und Leid zu sehen, dazu ein wichtiger Bestandteil ist, nicht das Ziel. 
+
+**Die Figur des Luzifer** 
+
+Die Seminarleitung erfragt zum Abschluss der heutigen Sitzung nach Allgemeinen Leseeindrücken zum Essay, es folgen einige Wortmeldungen mit diversen Eindrücken, gefolgt von der Frage, weshalb Murdoch Heidegger als Luzifer bezeichnet (S.87). Die Seminarleitung führt für die Antwort zunächst an, dass Luzifer so viel wie Lichtbringer bedeutet und kurz gefasst eine Figur ist, die gegen Gottes Gesetze verstößt, um Dinge sichtbar zu machen, die eigentlich verborgen bleiben sollen. Heidegger stellt das Sein in Frage, ordnet damit einen Teil der Metaphysik neu und ähnelt daher laut Murdoch der Figur Luzifer (S.87). Teufelsfiguren tauchen bei Murdoch immer wieder auf. Begründen lässt sich dies unter anderem durch eine ihrer Forschungs-Quellen: "Paradise Lost” von John Milton. Daraus ergibt sich das Ende der heutigen Sitzung, durch den Bezug Luzifers zum Essay “Die Souveränität des Guten Über andere Begriffe”, welches in der nächsten Sitzung besprochen wird und in welchem Murdoch sich auf Kants Idee des rationalen Menschen bezieht, der selbst Gott ist und er damit die Gottes Figur in seiner Theorie abschafft (S.96-97). An dieser Stelle erfüllt Kant, wie Heidegger zuvor die Kriterien der Luzifer-Figur. 
+
+**Literaturverzeichnis** Iris Murdoch, “Die Souveränität des Guten” (1971), Suhrkamp Verlag 2023, Deutsche Übersetzung von Eva- Maria Düringer 
+
+
+
+
+## Sitzung am 16.12.2026
+
+### Aufgabe zum Close Reading
+
+1. Bildet Kleingruppen von 3-4 Personen.
+2. Bearbeitet die Seiten 93-101 (Ende erster Absatz) nach folgenden Gesichtspunkten:
+  a) Intime Erstlektüre: Den Text in seiner eigenen Logik lesen, mit „kritischer Intimität“ statt kritischer Distanz. Was will der Text leisten? Welches Problem stellt er sich, und mit welchen Mitteln löst er es?
+  b) Argumentation und tragende Begriffe rekonstruieren: Begriffe, Unterscheidungen und Voraussetzungen herausarbeiten, die das Argument stützen. Was muss gelten, damit die Argumentation funktioniert?
+  c) Auf Sprache und Rhetorik achten: Metaphern, Beispiele, Übersetzungsprobleme und Bedeutungsverschiebungen untersuchen, möglichst am Originalwortlaut. Wo tut die Rhetorik etwas anderes, als die Logik behauptet?
+3. Dokumentiert Eure Ergebnisse und stellt sie in der anschließenden Plenumsdiskussion vor.
