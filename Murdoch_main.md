@@ -518,7 +518,11 @@ Die Seminarleitung erfragt zum Abschluss der heutigen Sitzung nach Allgemeinen L
 
 1. Bildet Kleingruppen von 3-4 Personen.
 2. Bearbeitet die Seiten 93-101 (Ende erster Absatz) nach folgenden Gesichtspunkten:
+   
   a) Intime Erstlektüre: Den Text in seiner eigenen Logik lesen, mit „kritischer Intimität“ statt kritischer Distanz. Was will der Text leisten? Welches Problem stellt er sich, und mit welchen Mitteln löst er es?
+
   b) Argumentation und tragende Begriffe rekonstruieren: Begriffe, Unterscheidungen und Voraussetzungen herausarbeiten, die das Argument stützen. Was muss gelten, damit die Argumentation funktioniert?
+  
   c) Auf Sprache und Rhetorik achten: Metaphern, Beispiele, Übersetzungsprobleme und Bedeutungsverschiebungen untersuchen, möglichst am Originalwortlaut. Wo tut die Rhetorik etwas anderes, als die Logik behauptet?
+  
 3. Dokumentiert Eure Ergebnisse und stellt sie in der anschließenden Plenumsdiskussion vor.
