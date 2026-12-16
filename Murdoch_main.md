@@ -86,13 +86,13 @@ Zu Beginn des Semesters wird eine ergänzende Textauswahl über OLAT bereitgeste
 - Existentialists and Mystics – Writings on Philosophy and Literature, Peter Conradi (Hrsg.), New York: Penguin Books, (1997)
 - ‘Thinking and Language’, in: Conradi, Peter (ed.): Existentialists and Mystics: Writings on Philosophy and Literature, Harmondsworth: Penguin Books, (1999)
 
-### Literatur über IRis Murdoch
+### Literatur über Iris Murdoch
 * Iris Murdoch and Her Work: Critical Essays, edited by Mustafa Kirca, and Sule Okuroglu, Ibidem Verlag, 2014. - (Uni-Netz)
 * Lipscomb, Benjamin J.B., The Women Are Up to Something: How Elizabeth Anscombe, Philippa Foot, Mary Midgley, and Iris Murdoch Revolutionized Ethics, New York 2021. - (Uni-Netz)
 * Mac Cumhail, Clare; Wiseman, Racheal: The Quartet. Wie vier Frauen die Philosophie zurück ins Leben brachten. München 2022. (Original: Metaphysical Animals. How Four Women Brought Philosophy Back to Life.) 
 
 
-# Hinweise für das Verfassen von Sitzungsprotokollen
+## Hinweise für das Verfassen von Sitzungsprotokollen
 
 ### I. Grundformen und Funktione
 1. Wortprotokoll, Verbalprotokoll – direkte Dokumentation des mündlichen Wortlauts z.B. bei Gerichtsverhandlungen
